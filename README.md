@@ -1,16 +1,21 @@
 # Taguchi Orthogonal Array DOE Optimizer
 
 [![CI](https://github.com/Shemal2203/taguchi-doe-optimizer/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/taguchi-doe-optimizer/actions/workflows/ci.yml)
+[![Live Web Lab](https://img.shields.io/badge/Live%20Web%20Lab-shemal2203.github.io-38D39F?style=flat-square)](https://shemal2203.github.io/taguchi-doe-optimizer/)
 ![Python 3.12](https://img.shields.io/badge/Python-3.12%20Stdlib-306998?style=flat-square&logo=python&logoColor=white)
 ![Arrays L4 L8 L9 L16 L18](https://img.shields.io/badge/Arrays-L4%20%C2%B7%20L8%20%C2%B7%20L9%20%C2%B7%20L16%20%C2%B7%20L18-176A73?style=flat-square)
 ![License MIT](https://img.shields.io/badge/License-MIT-E5B45B?style=flat-square)
+
+> **Live Interactive Browser Lab:** [**Launch Taguchi DOE & ANOVA Studio →**](https://shemal2203.github.io/taguchi-doe-optimizer/) *(interactive L8, L9, and L18 optimizer hosted on GitHub Pages)*
 
 > **Statistical Foundation:** Rooted in doctoral Taguchi-method optimization (PhD, Marwadi University) and applied to both engineering tolerances and commercial promotional experimentation — replacing costly one-factor-at-a-time trials with balanced orthogonal designs.
 
 Pure-Python 3.12 engine supporting **`L4`, `L8`, `L9`, `L16`, and `L18` mixed-level orthogonal arrays**, mathematical pairwise orthogonality validation, all three Signal-to-Noise ($S/N$) objectives, **ANOVA contribution breakdown with automatic error pooling**, and **additive confirmation prediction**.
 
 <p align="center">
-  <img src="./assets/taguchi_main_effects_anova.svg" alt="Taguchi L9 Main Effects Signal-to-Noise and ANOVA Contribution" width="100%" />
+  <a href="https://shemal2203.github.io/taguchi-doe-optimizer/">
+    <img src="./assets/taguchi_main_effects_anova.svg" alt="Taguchi L9 Main Effects Signal-to-Noise and ANOVA Contribution" width="100%" />
+  </a>
 </p>
 
 ## Signal-to-Noise Formulations (dB)

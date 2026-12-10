@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Taguchi Orthogonal Array &amp; ANOVA DOE Optimizer — Dr. Shemal Dave, PhD, PMP</title>
+  <meta
+    name="description"
+    content="Interactive Taguchi L4–L18 orthogonal array optimizer computing Signal-to-Noise ratios (Larger/Smaller/Nominal), ANOVA contribution with error pooling, and additive confirmation prediction."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./index.css" />
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <nav class="suite-bar" aria-label="Dr.D Interactive Decision Suite">
+      <span class="suite-brand">DR.D INTERACTIVE SUITE</span>
+      <div class="suite-links">
+        <a class="suite-link" href="https://shemal2203.github.io/nucleus-governed-mcp/">01 · Governed MCP</a>
+        <a class="suite-link" href="https://shemal2203.github.io/multisite-holtwinters-anomaly/">02 · Holt-Winters</a>
+        <a class="suite-link is-current" href="https://shemal2203.github.io/taguchi-doe-optimizer/" aria-current="page">03 · Taguchi DOE</a>
+        <a class="suite-link" href="https://shemal2203.github.io/capital-attribution-lab/">04 · Capital Attribution</a>
+        <a class="suite-link" href="https://shemal2203.github.io/igaming-economy-simulator/">05 · iGaming Economy</a>
+      </div>
+    </nav>
+
+    <header class="masthead">
+      <div>
+        <p class="eyebrow">DR.D INTELLIGENCE · PHD EXPERIMENTAL DESIGN STUDIO</p>
+        <h1>Taguchi Orthogonal Array &amp; ANOVA DOE Optimizer</h1>
+        <p class="subtitle">
+          Replace exponential full-factorial trial budgets with mathematically verified L8, L9, and L18 orthogonal designs, Signal-to-Noise (dB) robustness scoring, ANOVA error pooling, and live editable replicate cells.
+        </p>
+      </div>
+      <nav class="header-links" aria-label="Primary links">
+        <a class="nav-link" href="https://github.com/Shemal2203/taguchi-doe-optimizer" target="_blank" rel="noopener">GitHub Source</a>
+        <a class="nav-link" href="https://dr-danalytics.com/intelligence" target="_blank" rel="noopener">Dr.D Intelligence</a>
+        <a class="nav-link nav-link--accent" href="https://dr-danalytics.com/demo" target="_blank" rel="noopener">Nucleus Demo</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="control-strip" aria-label="DOE Controls">
+        <div class="profile-bar">
+          <div class="profile-tabs" role="tablist" aria-label="Case Study Orthogonal Designs">
+            <button type="button" class="profile-btn is-active" id="btn-study-promo_l9" data-study="promo_l9" role="tab" aria-selected="true">
+              L9 (3&#8308;) Commercial Promo <small>9 vs 81</small>
+            </button>
+            <button type="button" class="profile-btn" id="btn-study-process_l8" data-study="process_l8" role="tab" aria-selected="false">
+              L8 (2&#8311;) Process Defect <small>8 vs 128</small>
+            </button>
+            <button type="button" class="profile-btn" id="btn-study-floor_l18" data-study="floor_l18" role="tab" aria-selected="false">
+              L18 (2&sup1;&times;3&#8311;) Floor Merchandising <small>18 vs 4,374</small>
+            </button>
+            <button type="button" class="profile-btn" id="btn-study-tolerance_l9" data-study="tolerance_l9" role="tab" aria-selected="false">
+              L9 (3&#8308;) Nominal Tolerance <small>9 vs 81</small>
+            </button>
+          </div>
+          <div class="action-group">
+            <button type="button" class="btn-secondary" id="reset-study-btn">Reset Study Data</button>
+            <button type="button" class="btn-secondary" id="reseed-btn">New Noise Seed (<span id="seed-label">2203</span>)</button>
+            <button type="button" class="btn-secondary" id="export-csv-btn">Export DOE &amp; ANOVA CSV</button>
+          </div>
+        </div>
+
+        <div class="sliders-grid">
+          <div class="slider-control">
+            <div class="slider-head">
+              <label for="objective-select">Signal-to-Noise Objective</label>
+              <span class="slider-val" id="objective-badge">Larger</span>
+            </div>
+            <select id="objective-select" class="select-input">
+              <option value="larger_is_better">Larger-is-Better (Lift / Yield / Strength)</option>
+              <option value="smaller_is_better">Smaller-is-Better (Defects / Variance / Cost)</option>
+              <option value="nominal_is_best">Nominal-is-Best (Target Precision &mu;/&sigma;)</option>
+            </select>
+            <span class="slider-meta" id="objective-meta">Maximizes &eta; = -10&middot;log10(mean(1/y&sup2;))</span>
+          </div>
+
+          <div class="slider-control">
+            <div class="slider-head">
+              <label for="noise-slider">Operating Noise Perturbation</label>
+              <span class="slider-val" id="noise-value">0%</span>
+            </div>
+            <input id="noise-slider" type="range" min="0" max="200" step="25" value="0" />
+            <span class="slider-meta" id="noise-meta">0% = Exact Python seed 2203 replicate values</span>
+          </div>
+
+          <div class="slider-control">
+            <div class="slider-head">
+              <label for="pool-slider">Pooled Error Factors (ANOVA)</label>
+              <span class="slider-val" id="pool-value">1 factor</span>
+            </div>
+            <input id="pool-slider" type="range" min="1" max="3" step="1" value="1" />
+            <span class="slider-meta">Pools weakest SS factor(s) into MS_error for F-tests</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="kpi-strip" aria-label="Taguchi DOE Metrics">
+        <article class="kpi-card">
+          <div class="kpi-label">Experimental Efficiency</div>
+          <div class="kpi-value kpi-value--teal" id="kpi-efficiency">—</div>
+          <div class="kpi-sub" id="kpi-efficiency-sub">—</div>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-label">Confirmation Optimal S/N</div>
+          <div class="kpi-value kpi-value--emerald" id="kpi-opt-sn">—</div>
+          <div class="kpi-sub" id="kpi-opt-sn-sub">—</div>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-label">Primary Driver (Rank #1)</div>
+          <div class="kpi-value kpi-value--gold" id="kpi-top-driver">—</div>
+          <div class="kpi-sub" id="kpi-top-driver-sub">—</div>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-label">Orthogonality Proof</div>
+          <div class="kpi-value" id="kpi-ortho">—</div>
+          <div class="kpi-sub" id="kpi-ortho-sub">—</div>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-label">Optimal Factor Levels</div>
+          <div class="kpi-value" id="kpi-recipe">—</div>
+          <div class="kpi-sub" id="kpi-recipe-sub">—</div>
+        </article>
+      </section>
+
+      <section class="charts-grid" aria-label="Taguchi Response and ANOVA Plots">
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Main-Effects Signal-to-Noise Response Plot (dB)</h2>
+              <p class="panel-sub" id="study-subtitle">—</p>
+            </div>
+          </div>
+          <div class="readout-bar" id="main-effects-readout">
+            <span>Hover any factor point to inspect level mean S/N (dB) and Peak &Delta;</span>
+            <span>—</span>
+          </div>
+          <div class="svg-wrap" id="main-effects-svg-wrap"></div>
+          <div class="chart-legend">
+            <span class="legend-item"><span class="swatch" style="background: #22c1c3"></span>Level Mean S/N Trajectory</span>
+            <span class="legend-item"><span class="swatch" style="background: #38d39f"></span>Optimal Level Peak</span>
+            <span class="legend-item"><span class="swatch" style="background: #e5b45b"></span>Grand Mean (T&#772;)</span>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">ANOVA Pure Contribution (P'%) &amp; F-Ratio</h2>
+              <p class="panel-sub">Ranks statistically significant factors vs. pooled error variance</p>
+            </div>
+          </div>
+          <div class="readout-bar" id="anova-readout">
+            <span>Hover variance bars to compare Gross P%, Pure P'%, SS, and F-ratio</span>
+            <span>—</span>
+          </div>
+          <div class="svg-wrap" id="anova-svg-wrap"></div>
+          <div class="chart-legend">
+            <span class="legend-item"><span class="swatch" style="background: #38d39f"></span>Significant Factor (F &gt; 4)</span>
+            <span class="legend-item"><span class="swatch" style="background: #e5b45b"></span>Secondary Signal</span>
+            <span class="legend-item"><span class="swatch" style="background: #7188a8"></span>Pooled / Residual Error</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="details-grid" aria-label="ANOVA Decomposition and Editable Orthogonal Trials">
+        <article class="panel stacked-tables">
+          <div>
+            <div class="panel-header">
+              <div>
+                <h2 class="panel-title">ANOVA Variance Decomposition</h2>
+                <p class="panel-sub" id="anova-subtitle">Computed dynamically from Signal-to-Noise responses</p>
+              </div>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Source</th>
+                    <th class="num">SS</th>
+                    <th class="num">df</th>
+                    <th class="num">MS</th>
+                    <th class="num">F-Ratio</th>
+                    <th class="num">Gross P%</th>
+                    <th class="num">Pure P'%</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="anova-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div>
+            <div class="panel-header">
+              <div>
+                <h2 class="panel-title">Orthogonal Array Trial Matrix (Editable Replicates)</h2>
+                <p class="panel-sub">Edit any observation directly to test S/N sensitivity &amp; error pooling live</p>
+              </div>
+            </div>
+            <div class="table-scroll">
+              <table>
+                <thead id="trials-thead"></thead>
+                <tbody id="trials-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel diagnosis-box">
+          <div>
+            <h2 class="panel-title">Additive Confirmation Model &amp; Diagnosis</h2>
+            <p class="panel-sub">PhD Taguchi optimization synthesis</p>
+          </div>
+          <h3 class="diagnosis-headline" id="diagnosis-title">—</h3>
+          <p class="diagnosis-text" id="diagnosis-body">—</p>
+          <div class="formula-box" id="confirmation-formula">—</div>
+          <div class="diagnosis-facts" id="diagnosis-facts"></div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>Zero-dependency Browser Engine · Implements verified L8, L9, L18 orthogonal arrays &amp; Taguchi ANOVA in real time</div>
+      <div class="footer-links">
+        <a href="https://github.com/Shemal2203/taguchi-doe-optimizer" target="_blank" rel="noopener">Repository &amp; Tests (18/18)</a>
+        <a href="https://dr-danalytics.com/about" target="_blank" rel="noopener">Dr.D-Analytics</a>
+        <a href="https://dr-danalytics.com/intelligence" target="_blank" rel="noopener">Dr.D Intelligence</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
