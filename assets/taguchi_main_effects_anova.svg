@@ -13,52 +13,51 @@
   <text x="774" y="40" text-anchor="middle" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700">9 trials vs. 81 full-factorial (-88.9%)</text>
   <rect x="24" y="72" width="484" height="310" rx="8" fill="#10203A" stroke="#1D3251" stroke-width="1"/>
   <text x="40" y="95" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Main-Effects Plot for Mean S/N Ratio (dB)</text>
-  <text x="40" y="112" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5">Gold nodes mark optimal level per factor; dashed line = grand mean S/N</text>
-  <line x1="64" y1="330.0" x2="490" y2="330.0" stroke="#1D3251" stroke-width="1"/>
-  <text x="58" y="333.0" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">69.44</text>
-  <line x1="64" y1="264.0" x2="490" y2="264.0" stroke="#1D3251" stroke-width="1"/>
-  <text x="58" y="267.0" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">70.01</text>
-  <line x1="64" y1="196.0" x2="490" y2="196.0" stroke="#1D3251" stroke-width="1"/>
-  <text x="58" y="199.0" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">70.60</text>
+  <text x="40" y="112" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5">Gold nodes mark optimal level per factor · Dashed line = Grand Mean (70.24 dB)</text>
+  <line x1="64" y1="322.0" x2="490" y2="322.0" stroke="#1D3251" stroke-width="1"/>
+  <text x="58" y="325.0" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">69.44</text>
+  <line x1="64" y1="258.6" x2="490" y2="258.6" stroke="#1D3251" stroke-width="1"/>
+  <text x="58" y="261.6" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">70.01</text>
+  <line x1="64" y1="193.4" x2="490" y2="193.4" stroke="#1D3251" stroke-width="1"/>
+  <text x="58" y="196.4" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">70.60</text>
   <line x1="64" y1="130.0" x2="490" y2="130.0" stroke="#1D3251" stroke-width="1"/>
   <text x="58" y="133.0" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">71.17</text>
-  <line x1="64" y1="237.2" x2="490" y2="237.2" stroke="#8FA6C6" stroke-width="1" stroke-dasharray="4,3" opacity="0.85"/>
-  <text x="490" y="233.2" text-anchor="end" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">Mean 70.24 dB</text>
-  <polyline fill="none" stroke="#22C1C3" stroke-width="2.2" points="82.0,309.1 117.2,150.9 152.5,251.6"/>
-  <text x="117.2" y="346" text-anchor="middle" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">Offer</text>
-  <circle cx="82.0" cy="309.1" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
-  <text x="82.0" y="360" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Flat</text>
-  <circle cx="117.2" cy="150.9" r="4.6" fill="#E5B45B" stroke="#0B1628" stroke-width="1.2"/>
-  <text x="117.2" y="360" text-anchor="middle" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700">Mult</text>
-  <circle cx="152.5" cy="251.6" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
-  <text x="152.5" y="360" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Reb</text>
-  <line x1="170.5" y1="130" x2="170.5" y2="330" stroke="#1A2D49" stroke-width="1"/>
-  <polyline fill="none" stroke="#22C1C3" stroke-width="2.2" points="188.5,278.4 223.8,176.7 259.0,256.5"/>
-  <text x="223.8" y="346" text-anchor="middle" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">Reward</text>
-  <circle cx="188.5" cy="278.4" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
-  <text x="188.5" y="360" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">$15</text>
-  <circle cx="223.8" cy="176.7" r="4.6" fill="#E5B45B" stroke="#0B1628" stroke-width="1.2"/>
-  <text x="223.8" y="360" text-anchor="middle" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700">$30</text>
-  <circle cx="259.0" cy="256.5" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
-  <text x="259.0" y="360" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">$50</text>
-  <line x1="277.0" y1="130" x2="277.0" y2="330" stroke="#1A2D49" stroke-width="1"/>
-  <polyline fill="none" stroke="#22C1C3" stroke-width="2.2" points="295.0,262.0 330.2,248.9 365.5,200.7"/>
-  <text x="330.2" y="346" text-anchor="middle" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">Cadence</text>
-  <circle cx="295.0" cy="262.0" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
-  <text x="295.0" y="360" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Wkly</text>
-  <circle cx="330.2" cy="248.9" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
-  <text x="330.2" y="360" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Biwk</text>
-  <circle cx="365.5" cy="200.7" r="4.6" fill="#E5B45B" stroke="#0B1628" stroke-width="1.2"/>
-  <text x="365.5" y="360" text-anchor="middle" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700">Wknd</text>
-  <line x1="383.5" y1="130" x2="383.5" y2="330" stroke="#1A2D49" stroke-width="1"/>
-  <polyline fill="none" stroke="#22C1C3" stroke-width="2.2" points="401.5,229.2 436.8,234.4 472.0,247.9"/>
-  <text x="436.8" y="346" text-anchor="middle" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">Channel</text>
-  <circle cx="401.5" cy="229.2" r="4.6" fill="#E5B45B" stroke="#0B1628" stroke-width="1.2"/>
-  <text x="401.5" y="360" text-anchor="middle" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700">SMS</text>
-  <circle cx="436.8" cy="234.4" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
-  <text x="436.8" y="360" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Kiosk</text>
-  <circle cx="472.0" cy="247.9" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
-  <text x="472.0" y="360" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Mail</text>
+  <line x1="64" y1="232.9" x2="490" y2="232.9" stroke="#8FA6C6" stroke-width="1.1" stroke-dasharray="4,3" opacity="0.85"/>
+  <polyline fill="none" stroke="#22C1C3" stroke-width="2.2" points="82.0,301.9 117.2,150.1 152.5,246.7"/>
+  <text x="117.2" y="338" text-anchor="middle" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">Offer</text>
+  <circle cx="82.0" cy="301.9" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="82.0" y="352" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Flat</text>
+  <circle cx="117.2" cy="150.1" r="4.6" fill="#E5B45B" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="117.2" y="352" text-anchor="middle" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700">Mult</text>
+  <circle cx="152.5" cy="246.7" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="152.5" y="352" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Reb</text>
+  <line x1="170.5" y1="130" x2="170.5" y2="322" stroke="#1A2D49" stroke-width="1"/>
+  <polyline fill="none" stroke="#22C1C3" stroke-width="2.2" points="188.5,272.4 223.8,174.8 259.0,251.4"/>
+  <text x="223.8" y="338" text-anchor="middle" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">Reward</text>
+  <circle cx="188.5" cy="272.4" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="188.5" y="352" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">$15</text>
+  <circle cx="223.8" cy="174.8" r="4.6" fill="#E5B45B" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="223.8" y="352" text-anchor="middle" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700">$30</text>
+  <circle cx="259.0" cy="251.4" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="259.0" y="352" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">$50</text>
+  <line x1="277.0" y1="130" x2="277.0" y2="322" stroke="#1A2D49" stroke-width="1"/>
+  <polyline fill="none" stroke="#22C1C3" stroke-width="2.2" points="295.0,256.7 330.2,244.1 365.5,197.9"/>
+  <text x="330.2" y="338" text-anchor="middle" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">Cadence</text>
+  <circle cx="295.0" cy="256.7" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="295.0" y="352" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Wkly</text>
+  <circle cx="330.2" cy="244.1" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="330.2" y="352" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Biwk</text>
+  <circle cx="365.5" cy="197.9" r="4.6" fill="#E5B45B" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="365.5" y="352" text-anchor="middle" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700">Wknd</text>
+  <line x1="383.5" y1="130" x2="383.5" y2="322" stroke="#1A2D49" stroke-width="1"/>
+  <polyline fill="none" stroke="#22C1C3" stroke-width="2.2" points="401.5,225.2 436.8,230.3 472.0,243.2"/>
+  <text x="436.8" y="338" text-anchor="middle" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">Channel</text>
+  <circle cx="401.5" cy="225.2" r="4.6" fill="#E5B45B" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="401.5" y="352" text-anchor="middle" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="700">SMS</text>
+  <circle cx="436.8" cy="230.3" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="436.8" y="352" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Kiosk</text>
+  <circle cx="472.0" cy="243.2" r="3.4" fill="#22C1C3" stroke="#0B1628" stroke-width="1.2"/>
+  <text x="472.0" y="352" text-anchor="middle" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="400">Mail</text>
   <text x="40" y="374" fill="#38D39F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Optimal: Offer=Tiered Multiplier · Reward=$30 · Cadence=Weekend-Only · Channel=SMS + App</text>
   <rect x="524" y="72" width="372" height="310" rx="8" fill="#10203A" stroke="#1D3251" stroke-width="1"/>
   <text x="540" y="95" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">ANOVA Factor Contribution (P%)</text>

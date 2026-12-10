@@ -41,10 +41,10 @@ def generate_taguchi_svg(output_path: Path) -> dict:
         # Left panel: 4-factor S/N Main Effects plot
         '  <rect x="24" y="72" width="484" height="310" rx="8" fill="#10203A" stroke="#1D3251" stroke-width="1"/>',
         '  <text x="40" y="95" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Main-Effects Plot for Mean S/N Ratio (dB)</text>',
-        '  <text x="40" y="112" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, Helvetica, Arial, sans-serif" font-size="10.5">Gold nodes mark optimal level per factor; dashed line = grand mean S/N</text>',
+        f'  <text x="40" y="112" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, Helvetica, Arial, sans-serif" font-size="10.5">Gold nodes mark optimal level per factor · Dashed line = Grand Mean ({res["overall_mean_sn"]:.2f} dB)</text>',
     ]
 
-    px0, py0, pw, ph = 64, 130, 426, 200
+    px0, py0, pw, ph = 64, 130, 426, 192
 
     def sy(val: float) -> float:
         return py0 + ph - ((val - sn_min) / (sn_max - sn_min)) * ph
@@ -58,12 +58,11 @@ def generate_taguchi_svg(output_path: Path) -> dict:
             f'  <text x="{px0 - 6}" y="{gy + 3:.1f}" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">{gval:.2f}</text>',
         ])
 
-    # Grand mean S/N line
+    # Grand mean S/N line (label already shown cleanly in subtitle so it never collides with polylines)
     mean_y = sy(res["overall_mean_sn"])
-    lines.extend([
-        f'  <line x1="{px0}" y1="{mean_y:.1f}" x2="{px0 + pw}" y2="{mean_y:.1f}" stroke="#8FA6C6" stroke-width="1" stroke-dasharray="4,3" opacity="0.85"/>',
-        f'  <text x="{px0 + pw}" y="{mean_y - 4:.1f}" text-anchor="end" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, \'Segoe UI\', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">Mean {res["overall_mean_sn"]:.2f} dB</text>',
-    ])
+    lines.append(
+        f'  <line x1="{px0}" y1="{mean_y:.1f}" x2="{px0 + pw}" y2="{mean_y:.1f}" stroke="#8FA6C6" stroke-width="1.1" stroke-dasharray="4,3" opacity="0.85"/>'
+    )
 
     # 4 factor sub-panels across px0..px0+pw
     sub_w = pw / 4.0
